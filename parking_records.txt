@@ -1,0 +1,6 @@
+[ENTRY] 2026-06-10 11:29:59 | Plate: RAA 120 H | Type: Truck | Slot: T-01 | Zone: Zone C
+[ENTRY] 2026-06-10 11:57:06 | Plate: RAA 100 K | Type: Car | Slot: C-02 | Zone: Zone B
+[ENTRY] 2026-06-10 12:03:12 | Plate: RAA 100 K | Type: Car | Slot: C-02 | Zone: Zone B
+[EXIT] 2026-06-10 12:03:23 | Plate: RAA 100 K | Type: Car | Slot: C-02 | Zone: Zone B | Entry: 2026-06-10 12:03:12 | Hours Billed: 1 | Rate: 1000.000000 RWF/hr | Total Fee: 1000.000000 RWF
+ENTRY|RAA 300 J|Car|C-02|Zone B|2026-06-10 12:25:11
+EXIT|RAA 300 J|Car|C-02|Zone B|2026-06-10 12:25:11|2026-06-10 12:26:40|1|1000|1000
